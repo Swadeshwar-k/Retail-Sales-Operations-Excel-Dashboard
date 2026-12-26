@@ -56,7 +56,11 @@ supplier, regional and delivery performance.
 
 ## Dashboard Preview
 
-![Executive Dashboard](Screenshots/Executive_Dashboard.png)
+<img width="1052" height="594" alt="Home" src="https://github.com/user-attachments/assets/a3182e16-d0d1-496d-bafe-8e59a6d7a7ce" />
+<img width="1103" height="636" alt="Dashboard" src="https://github.com/user-attachments/assets/45c6df65-8210-4e91-add7-c9d6dcbd21ed" />
+
+
+
 
 ## Skills Demonstrated
 
